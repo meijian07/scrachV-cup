@@ -1,0 +1,21 @@
+# Large offline Docker image tarball (kept locally / cloud drive; exceeds GitHub 100MB limit)
+*.tar
+*.tar.gz
+
+# Compiled simulators (rebuild from rv32sim/sim.c via gcc -O2 or setup_linux.sh)
+rv32sim/sim
+rv32sim/sim.exe
+
+# Python caches & temporary backups
+__pycache__/
+*.pyc
+*.pyo
+*.stage2.bak
+
+# Temporary / stray local files
+t1.py
+src/gen_conv2d_tmp_test.py
+bak_r6/src/gen_conv2d_tmp_test.py
+
+# Contest binary inputs dropped into data/ (keep data/README.txt)
+data/*.bin
